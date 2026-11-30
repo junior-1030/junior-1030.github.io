@@ -1,0 +1,9 @@
+node_modules/
+.next/
+out/
+.env*
+*.tsbuildinfo
+next-env.d.ts
+
+# Copias sin editar de las capturas (no se publican)
+capturas-originales/
