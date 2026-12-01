@@ -25,7 +25,8 @@ Todo el contenido está en **`data/perfil.ts`**. No necesitas tocar nada más.
   `public/proyectos/` con versiones reducidas y con marca de agua; no copies ahí imágenes a mano.
 - **Mostrar los botones "Ver código":** cuando tus repositorios sean públicos, cambia
   `reposPublicos` a `true`.
-- **Actualizar tu CV:** reemplaza `public/Isidro_Moreno_CV.pdf` con el mismo nombre.
+- **Actualizar tu CV:** reemplaza `public/Isidro_Moreno_CV.pdf` con el mismo nombre y ejecuta
+  `powershell -ExecutionPolicy Bypass -File scripts\vista-cv.ps1` para actualizar la vista previa.
 
 ## Publicarlo en GitHub Pages
 

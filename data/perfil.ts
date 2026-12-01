@@ -19,6 +19,8 @@ export const perfil = {
   linkedin: "https://www.linkedin.com/in/isidro-moreno-diaz-9112a1453/",
   github: "https://github.com/junior-1030",
   cv: "/Isidro_Moreno_CV.pdf",
+  // Vista previa del CV. Al cambiar el PDF, vuelve a ejecutar scripts/vista-cv.ps1.
+  cvVista: "/cv-vista.png",
   // Para cambiar la foto, reemplaza public/foto.png (idealmente PNG con fondo transparente).
   foto: "/Retrato_profesional_con_traje_negro-removebg-preview (1).png",
 };
@@ -59,7 +61,7 @@ export const proyectos: Proyecto[] = [
     color: "#a8261d",
     nombre: "SIGOF-Bomberos",
     subtitulo: "Sistema de reportes operativos y financieros",
-    contexto: "Proyecto integrador, equipo de 3",
+    contexto: "Proyecto integrador, equipo de 3, líder de proyecto",
     periodo: "09/2026 – 12/2026",
     queEs:
       "Un sistema web para el H. Cuerpo de Bomberos y Rescate de Puruándiro, que registraba sus emergencias y finanzas en papel. " +

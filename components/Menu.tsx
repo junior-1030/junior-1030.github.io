@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { perfil } from "@/data/perfil";
+import VisorCV from "@/components/VisorCV";
 
 const enlaces = [
   { id: "proyectos", texto: "Proyectos" },
@@ -45,9 +46,7 @@ export default function Menu() {
             </li>
           ))}
         </ul>
-        <a href={perfil.cv} download className="boton self-center bg-tinta !px-4 !py-2 text-sm text-white hover:bg-cobalto">
-          Descargar CV
-        </a>
+        <VisorCV className="boton self-center bg-tinta !px-4 !py-2 text-sm text-white hover:bg-cobalto" />
       </div>
     </nav>
   );
